@@ -1,0 +1,12 @@
+{
+    "meta": {
+        "module": "paymentfalculate",
+        "uuid": 1933486,
+        "checksum": "rp52af"
+    },
+    "settings": {
+        "retries": 3,
+        "enabled": true,
+        "mode": "staging"
+    }
+}
